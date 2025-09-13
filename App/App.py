@@ -92,7 +92,7 @@ def course_recommender(course_list):
 
 
 # sql connector
-connection = pymysql.connect(host='localhost',user='root',password='Xyz@1234',db='cv')
+connection = pymysql.connect(host='localhost',user='root',password='abc',db='cv')
 cursor = connection.cursor()
 
 
